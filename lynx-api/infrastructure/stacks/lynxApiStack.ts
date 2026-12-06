@@ -244,7 +244,7 @@ export class LynxAPIStack extends Stack {
     const functionName = "lynx-graphql";
     return new LambdaFunction(this, "lynxGraphqlLambda", {
       functionName,
-      runtime: Runtime.NODEJS_22_X,
+      runtime: Runtime.NODEJS_26_X,
       handler: "index.handler",
       code: Code.fromAsset("dist/graphql"),
       role: this.createGraphqlAPILambdaRole(
@@ -356,7 +356,7 @@ export class LynxAPIStack extends Stack {
     const functionName = "lynx-unzipper";
     const unzipperLambda = new LambdaFunction(this, "lynxUnzipperLambda", {
       functionName,
-      runtime: Runtime.NODEJS_22_X,
+      runtime: Runtime.NODEJS_26_X,
       handler: "index.handler",
       code: Code.fromAsset("dist/unzipper"),
       role: this.createUnzipperLambdaRole(
@@ -417,7 +417,7 @@ export class LynxAPIStack extends Stack {
     const functionName = "lynx-reducer";
     const reducerLambda = new LambdaFunction(this, "lynxReducerLambda", {
       functionName,
-      runtime: Runtime.NODEJS_22_X,
+      runtime: Runtime.NODEJS_26_X,
       handler: "index.handler",
       code: Code.fromAsset("dist/reducer"),
       role: this.createReducerLambdaRole(
